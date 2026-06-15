@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tumugi Admin Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">Tumugi<span>.</span></div>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a href="#" class="sidebar-link active">Dashboard</a>
+        <a href="#" class="sidebar-link">Reports</a>
+        <a href="#" class="sidebar-link">Products</a>
+        <a href="#" class="sidebar-link">Customers</a>
+        <a href="#" class="sidebar-link">Settings</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="#" class="launch-pos-btn">Launch POS</a>
+      </div>
+    </aside>
+
+    <div class="admin-container">
+      <header class="admin-header">
+        <div class="header-left">
+          <h1 class="header-title">Admin Dashboard</h1>
+        </div>
+
+        <div class="header-right profile-btn-wrapper">
+          <button class="profile-btn">
+            <span class="profile-avatar">AD</span>
+            <span class="profile-info">
+              <span class="profile-name">Admin User</span>
+              <span class="profile-role">Manager</span>
+            </span>
+          </button>
+
+          <div class="user-dropdown-menu">
+            <div class="dropdown-header">
+              <div class="dropdown-header-name">Admin User</div>
+              <div class="dropdown-header-sub">admin@tumugi.com</div>
+            </div>
+            <a href="#" class="dropdown-item">Profile</a>
+            <a href="#" class="dropdown-item">Account Settings</a>
+            <div class="dropdown-divider"></div>
+            <a href="#" class="dropdown-item danger">Sign Out</a>
+          </div>
+        </div>
+      </header>
+
+      <main class="admin-main">
+        <section class="page-header-row">
+          <div>
+            <h2 class="page-main-heading">Sales Overview</h2>
+            <p class="page-subtext">Monitor store performance, revenue, and product activity.</p>
+          </div>
+
+          <div class="mode-toggle-container">
+            <a href="#" class="mode-toggle-btn active">Daily</a>
+            <a href="#" class="mode-toggle-btn">Monthly</a>
+          </div>
+        </section>
+
+        <section class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">Revenue</span>
+              <span class="kpi-icon pink">$</span>
+            </div>
+            <div class="kpi-value">$12,840</div>
+            <div class="kpi-subtext"><span class="badge-pct up">+12%</span> vs yesterday</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">Orders</span>
+              <span class="kpi-icon violet">#</span>
+            </div>
+            <div class="kpi-value">428</div>
+            <div class="kpi-subtext"><span class="badge-pct up">+8%</span> today</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">Customers</span>
+              <span class="kpi-icon emerald">◎</span>
+            </div>
+            <div class="kpi-value">1,204</div>
+            <div class="kpi-subtext">Active this month</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">Refunds</span>
+              <span class="kpi-icon amber">!</span>
+            </div>
+            <div class="kpi-value">14</div>
+            <div class="kpi-subtext"><span class="badge-pct down">-3%</span> improved</div>
+          </div>
+        </section>
+
+        <section class="filter-bar-card">
+          <div class="date-navigator">
+            <button class="nav-arrow-btn">‹</button>
+            <input class="form-input-date" type="date" />
+            <button class="nav-arrow-btn">›</button>
+          </div>
+
+          <select class="form-input-select">
+            <option>All Categories</option>
+            <option>Food</option>
+            <option>Drinks</option>
+            <option>Desserts</option>
+          </select>
+
+          <button class="btn-primary">Export Report</button>
+        </section>
+
+        <section class="grid-2-1">
+          <div class="chart-container-card">
+            <div class="chart-header">
+              <div>
+                <h3 class="chart-info-title">Revenue Trend</h3>
+                <p class="chart-info-sub">Today’s sales performance</p>
+              </div>
+              <div class="chart-legend">
+                <span class="legend-item">
+                  <span class="legend-dot" style="background: var(--pink-500);"></span>
+                  Sales
+                </span>
+              </div>
+            </div>
+
+            <div class="chart-canvas-wrapper height-52">
+              <div class="top-products-list">
+                <div class="top-product-item">
+                  <span class="top-product-index">1</span>
+                  <div class="top-product-bar-wrapper">
+                    <div class="top-product-info-row">
+                      <span class="top-product-name">Matcha Latte <span>Drinks</span></span>
+                      <span class="top-product-rev">$3,240</span>
+                    </div>
+                    <div class="top-product-bar-track">
+                      <div class="top-product-bar-fill" style="width: 86%; background: var(--pink-500);"></div>
+                    </div>
+                  </div>
+                  <span class="top-product-qty">128 sold</span>
+                </div>
+
+                <div class="top-product-item">
+                  <span class="top-product-index">2</span>
+                  <div class="top-product-bar-wrapper">
+                    <div class="top-product-info-row">
+                      <span class="top-product-name">Strawberry Cake <span>Desserts</span></span>
+                      <span class="top-product-rev">$2,810</span>
+                    </div>
+                    <div class="top-product-bar-track">
+                      <div class="top-product-bar-fill" style="width: 72%; background: var(--violet-500);"></div>
+                    </div>
+                  </div>
+                  <span class="top-product-qty">96 sold</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="table-header-title">Quick Stats</h3>
+            <div class="secondary-stats-grid" style="margin-top:16px;">
+              <div class="stat-box">
+                <div class="stat-box-label">Stock Low</div>
+                <div class="stat-box-value danger">7</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-box-label">Staff</div>
+                <div class="stat-box-value">12</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-box-label">Tables</div>
+                <div class="stat-box-value">18</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-box-label">Rating</div>
+                <div class="stat-box-value">4.8</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="table-wrapper">
+          <div class="table-header">
+            <div>
+              <h3 class="table-header-title">Recent Orders</h3>
+              <p class="table-header-sub">Latest transactions from the POS</p>
+            </div>
+            <button class="btn-secondary">View All</button>
+          </div>
+
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Order</th>
+                  <th>Customer</th>
+                  <th>Category</th>
+                  <th>Total</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>#1024</td>
+                  <td>Nina Silva</td>
+                  <td><span class="tag-category">Drinks</span></td>
+                  <td>$42.00</td>
+                  <td><span class="badge-pct up">Paid</span></td>
+                </tr>
+                <tr>
+                  <td>#1025</td>
+                  <td>Amal Perera</td>
+                  <td><span class="tag-category">Desserts</span></td>
+                  <td>$31.50</td>
+                  <td><span class="badge-pct up">Paid</span></td>
+                </tr>
+                <tr>
+                  <td>#1026</td>
+                  <td>Sara Jay</td>
+                  <td><span class="tag-category">Food</span></td>
+                  <td>$58.25</td>
+                  <td><span class="badge-pct down">Pending</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
